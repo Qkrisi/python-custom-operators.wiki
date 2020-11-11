@@ -40,7 +40,6 @@ print("New increment: ", ++x)
 
 ```py
 #__main__.py
-#__main__.py
 
 import CustomOperators
 
